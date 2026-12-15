@@ -1,19 +1,23 @@
-## Hi, I'm Haitam 👋
+## About Me
 
-**Full-Stack Developer · Secure Coding · DevSecOps**
+I'm Haitam, a full-stack developer who cares about building software that is **secure by default**.
 
-I build secure web apps and APIs, and I work with freelance clients in the Netherlands and France.
+## Professional
 
-### 🚀 Projects
+I build web apps and APIs with **TypeScript, Next.js, Node.js and ASP.NET Core**, with a focus on secure coding: safe authentication, protected APIs and clean architecture.
 
-- **[express-secure-api](https://github.com/Haitam-Elabichi/express-secure-api)**: secure REST API with JWT, argon2id and CI
-- **[aspnet-core-learning](https://github.com/Haitam-Elabichi/aspnet-core-learning)**: backend REST API with C# and ASP.NET Core
-- **[stock-management-desktop](https://github.com/Haitam-Elabichi/stock-management-desktop)**: desktop stock management app with Java
+I work as a **freelance developer** on real client projects: e-commerce websites, business platforms and backend systems. I'm open to new freelance projects and full-time roles.
 
-### 🛠️ Tech
+## Security & DevOps
 
-TypeScript · Next.js · Node.js · Express · C# · ASP.NET Core · PostgreSQL · Docker · Linux · Wazuh
+I build hands-on security labs to sharpen my skills: an enterprise SOC lab with **Wazuh, pfSense and Sysmon**, threat-hunting investigations, and **Active Directory** security. I also handle DevOps work like CI/CD, Docker and Linux servers.
 
-### 📫 Contact
+My public work: [express-secure-api](https://github.com/Haitam-Elabichi/express-secure-api), a production-ready API with JWT, argon2id hashing and a CI pipeline.
 
-[LinkedIn](https://linkedin.com/in/haitam-elabichi-754638379)
+## Personal
+
+[Write 1 or 2 sentences about you: where you're from, what you like outside code, or what you're learning now.]
+
+I believe good software is built like a good house: strong foundations first, then the rest. 🔐
+
+📫 [LinkedIn](https://linkedin.com/in/haitam-elabichi-754638379)

@@ -16,7 +16,7 @@ My public work: [express-secure-api](https://github.com/Haitam-Elabichi/express-
 
 ## Personal
 
-[Write 1 or 2 sentences about you: where you're from, what you like outside code, or what you're learning now.]
+I'm based in **Morocco** 🇲🇦. Right now I'm focused on growing in **security, software engineering and cloud**: building systems that are secure, reliable and ready to scale.
 
 I believe good software is built like a good house: strong foundations first, then the rest. 🔐
 
